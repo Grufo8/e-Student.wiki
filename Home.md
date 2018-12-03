@@ -1,18 +1,18 @@
 Welcome to the e-Student wiki!
 
-# **Summary**
-In this section students will receive information what for and how to use the web portal for students at New Bulgarian University.
-
 ![](https://student.nbu.bg/images/logo-estudent.png)
 
-# **Detailed overview**
+# **_Summary_** 
+In this section students will receive information what for and how to use the web portal for students at New Bulgarian University.
+
+# **_Detailed overview_**
 On this platform the students are able to go through their profile at the university. Students can:
 * See the latest information and news about the university
 * Check their schedule/ schedule of the lecturers
 * Enroll
 * Check their grades and exam dates
 
-# **Prerequisites**
+# **_Prerequisites_**
 In order to be able to log in on the platform, you must be enrolled in the university and have a stable internet connection.
 
 ### Steps to log in
@@ -20,7 +20,7 @@ In order to be able to log in on the platform, you must be enrolled in the unive
 2. Enter your faculty number and your password.
 3. You will land on the home page.
 
-# Examples
+# **_Examples_**
 
 ## 1. On the e-Student platform you can check your timetable. Here is a brief explanation how to do this.  
 
