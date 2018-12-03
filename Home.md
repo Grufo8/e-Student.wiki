@@ -1,5 +1,3 @@
-Welcome to the e-Student wiki!
-
 ![](https://student.nbu.bg/images/logo-estudent.png)
 
 # **_Summary_** 
